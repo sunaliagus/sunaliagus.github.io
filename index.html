@@ -270,8 +270,8 @@ section{padding:5rem 2rem}
 /* ── CONTACT ── */
 #contact{background:linear-gradient(150deg,#fffdf8,#faf3e4);border-top:1px solid var(--bd)}
 .con-inner{text-align:center;max-width:660px;margin:0 auto}
-.con-links{display:flex;justify-content:center;flex-wrap:wrap;gap:.85rem;margin-top:2rem}
-.con-a{display:flex;align-items:center;gap:.55rem;padding:.78rem 1.7rem;border-radius:10px;border:1.5px solid var(--bd);color:var(--by);font-size:.82rem;font-weight:500;background:var(--sf);box-shadow:var(--sh);white-space:nowrap;transition:all .22s}
+.con-links{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;margin:2rem auto 0;max-width:640px}
+.con-a{display:flex;align-items:center;justify-content:center;gap:.55rem;width:100%;box-sizing:border-box;padding:.78rem 1.7rem;border-radius:10px;border:1.5px solid var(--bd);color:var(--by);font-size:.82rem;font-weight:500;background:var(--sf);box-shadow:var(--sh);white-space:nowrap;transition:all .22s}
 .con-a:hover{border-color:var(--gd);color:var(--gd);transform:translateY(-3px);box-shadow:0 6px 20px rgba(184,137,42,.16);background:var(--gbg)}
 
 
@@ -312,7 +312,7 @@ footer strong{color:#fbbf24}
   .tzbar{flex-direction:column;align-items:flex-start;gap:.4rem}
   .chip{font-size:.7rem;padding:.3rem .75rem}
   .port-grid{grid-template-columns:1fr}
-  .con-links{flex-direction:column;align-items:center}
+  .con-links{grid-template-columns:1fr}
   .con-a{width:100%;justify-content:center}
 }
 
